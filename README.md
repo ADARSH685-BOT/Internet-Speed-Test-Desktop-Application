@@ -1,4 +1,5 @@
 # ⚡ CyberSpeed: Next-Gen Internet Speed Tester
+<img width="1902" height="984" alt="Screenshot 2026-05-07 005144" src="https://github.com/user-attachments/assets/eac537bd-e34e-4ee5-bfa1-9752a29044b2" />
 
 ![Cyberpunk Aesthetic](https://img.shields.io/badge/Aesthetic-Cyberpunk-ff00ff?style=for-the-badge)
 ![Python Version](https://img.shields.io/badge/Python-3.12-00f2ff?style=for-the-badge&logo=python)
