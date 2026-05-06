@@ -1,0 +1,6 @@
+customtkinter
+speedtest-cli
+matplotlib
+requests
+fpdf2
+pillow
